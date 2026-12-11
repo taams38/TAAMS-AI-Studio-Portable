@@ -1,6 +1,6 @@
 # TAAMS AI Studio Portable — v0.1
 
-Laboratoire d'IA local pour Windows 10/11 x64. Interface web française servie uniquement sur 127.0.0.1, aucune bibliothèque Python externe, aucune clé API. Prototype indépendant de JARVIS et Hermes.
+Laboratoire d'IA local pour Windows 10/11 x64. Interface web française servie uniquement sur 127.0.0.1, aucune bibliothèque Python externe, aucune clé API. Prototype indépendant 
 
 ## Démarrer avec Ollama déjà installé
 
