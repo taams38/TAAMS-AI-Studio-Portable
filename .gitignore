@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+Engines/*
+!Engines/.gitkeep
+Models/*
+!Models/.gitkeep
+Data/*
+!Data/.gitkeep
+.env
+*.zip
